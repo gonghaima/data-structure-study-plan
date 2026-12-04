@@ -1,4 +1,4 @@
-Follow the pattern for /Users/stevengong/study/data-structure-study-plan/week5/TreeProperties/BalancedBinaryTree/question.md, create a new folder and question.md for **Convert Sorted Array to Binary Search Tree** (LeetCode #108) in the folder /Users/stevengong/study/data-structure-study-plan/week5/BinarySearchTree
+Follow the pattern for /Users/stevengong/study/data-structure-study-plan/week5/TreeProperties/BalancedBinaryTree/question.md, create a new folder and question.md for **Convert BST to Greater Tree** (LeetCode #538) in the folder /Users/stevengong/study/data-structure-study-plan/week5/BinarySearchTree
 
 Follow the pattern for /Users/stevengong/study/data-structure-study-plan/week5/ValidateBinarySearchTree/question.md, create a new folder and question.md from this https://leetcode.com/problems/n-ary-tree-level-order-traversal/
 
