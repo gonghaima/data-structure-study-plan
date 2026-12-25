@@ -1,4 +1,4 @@
-Follow the pattern for /Users/stevengong/study/data-structure-study-plan/week5/TreeProperties/BalancedBinaryTree/question.md, create a new folder and question.md for **Construct Binary Tree from Preorder and Inorder** (LeetCode #105) in the folder /Users/stevengong/study/data-structure-study-plan/week5/BinarySearchTree/Construction
+Follow the pattern for /Users/stevengong/study/data-structure-study-plan/week5/TreeProperties/BalancedBinaryTree/question.md, create a new folder and question.md for **Construct Binary Tree from Inorder and Postorder** (LeetCode #106) in the folder /Users/stevengong/study/data-structure-study-plan/week5/BinarySearchTree/Construction
 
 Follow the pattern for /Users/stevengong/study/data-structure-study-plan/week5/ValidateBinarySearchTree/question.md, create a new folder and question.md from this https://leetcode.com/problems/n-ary-tree-level-order-traversal/
 
